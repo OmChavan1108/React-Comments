@@ -1,0 +1,125 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container */
+.comment-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card style */
+.comment-form {
+  width: 420px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Heading */
+.comment-form h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+/* Labels */
+.comment-form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+/* Inputs & Textarea */
+.comment-form input,
+.comment-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.comment-form input:focus,
+.comment-form textarea:focus {
+  border-color: #4facfe;
+  box-shadow: 0px 0px 6px rgba(79, 172, 254, 0.6);
+}
+
+/* Textarea */
+.comment-form textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+/* Star rating */
+.star-rating {
+  display: flex;
+  gap: 8px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.star {
+  color: #ccc;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.star:hover {
+  transform: scale(1.2);
+  color: #ff9800;
+}
+
+.star.filled {
+  color: #ff9800;
+  text-shadow: 0px 0px 10px rgba(255, 152, 0, 0.6);
+}
+
+/* Submit button */
+.comment-form button {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.comment-form button:hover {
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 12px rgba(0, 242, 254, 0.4);
+}
